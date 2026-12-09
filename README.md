@@ -49,10 +49,14 @@ terraform plan
 terraform apply
 Destrua os recursos ao finalizar os testes:
 
-Bash
+Bash<img width="1344" height="756" alt="diagrama" src="https://github.com/user-attachments/assets/a7b7b3b5-5ad5-4296-a6f6-d9814292d6b6" />
+
 terraform destroy
 Autor
 Desenvolvido por Yago Henrique Firmino da Silva Lóz — LinkedIn
+
+
+
 
 
 -----------
