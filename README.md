@@ -55,8 +55,6 @@ Destrua os recursos ao finalizar os testes:
 
 ### Arquitetura do Projeto
 
-### Arquitetura do Projeto
-
 ![Diagrama da Arquitetura AWS](https://github.com/user-attachments/assets/a7b7b3b5-5ad5-4296-a6f6-d9814292d6b6)
 
 terraform destroy
