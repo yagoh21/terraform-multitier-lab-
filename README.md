@@ -14,7 +14,7 @@ O ambiente foi estruturado em camadas isoladas dentro de uma VPC na região `us-
 
 ## Estrutura de Arquivos
 
-```text
+```text```
 terraform-multitier-lab/
 ├── .gitignore
 ├── compute.tf
@@ -49,13 +49,18 @@ terraform plan
 terraform apply
 Destrua os recursos ao finalizar os testes:
 
-Bash
+Destrua os recursos ao finalizar os testes:
+
+```bash```
 
 ### Arquitetura do Projeto
 
-<img width="1344" height="756" alt="Diagrama da arquitetura AWS" src="[https://github.com/user-attachments/assets/a7b7b3b5-5ad5-4296-a6f6-d9814292d6b6](https://github.com/user-attachments/assets/a7b7b3b5-5ad5-4296-a6f6-d9814292d6b6)" />
+### Arquitetura do Projeto
+
+![Diagrama da Arquitetura AWS](https://github.com/user-attachments/assets/a7b7b3b5-5ad5-4296-a6f6-d9814292d6b6)
 
 terraform destroy
+
 Autor
 Desenvolvido por Yago Henrique Firmino da Silva Lóz — LinkedIn
 
